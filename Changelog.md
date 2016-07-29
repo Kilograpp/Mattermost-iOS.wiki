@@ -47,7 +47,7 @@ One of the most required items in any chat - are pictures. Working with em shoul
 ### Files
 Sometimes you need to handle text files and documents. We made it easy - you can open it in Safari like any other incoming file from web or copy its URL to handle it with another app.
 
-![](http://cloud.kilograpp.com/f/87844ea9dc/?dl=1&r=1) 
+![](http://cloud.kilograpp.com/f/87844ea9dc/?dl=1&t=1) 
 
 
 ### Performance
